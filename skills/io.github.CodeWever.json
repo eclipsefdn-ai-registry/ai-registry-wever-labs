@@ -1,6 +1,6 @@
 {
   "skillId": "io.github.CodeWever",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": {
     "url": "https://github.com/CodeWever/wever-labs-mcp-registry.git",
     "path": [
@@ -35,6 +35,7 @@
       "skills/agent-events",
       "skills/agent-feedback",
       "skills/agent-fisheries-records",
+      "skills/agent-florist-records",
       "skills/agent-food-safety-records",
       "skills/agent-forestry-records",
       "skills/agent-franchise-records",
@@ -52,11 +53,13 @@
       "skills/agent-healthcare",
       "skills/agent-hiring",
       "skills/agent-hospitality-records",
+      "skills/agent-hvac-records",
       "skills/agent-insurance",
       "skills/agent-inventory",
       "skills/agent-ip-records",
       "skills/agent-knowledge",
       "skills/agent-labor-verification",
+      "skills/agent-landscaping-records",
       "skills/agent-learning",
       "skills/agent-legal",
       "skills/agent-limits",
@@ -113,6 +116,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "be501b7aa91a4893cbe4293afc92e7f433035df4"
+    "ref": "7adb96db7231d649e12bdbc0395e35a5edfb5e9b"
   }
 }

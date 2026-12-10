@@ -1,8 +1,9 @@
 {
   "serverId": "io.github.CodeWever/wever-labs-products",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "config": {
     "type": "streamable-http",
     "url": "https://weverlabs.com/mcp"
-  }
+  },
+  "version": "0.8.2-registry.91"
 }
