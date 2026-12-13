@@ -30,6 +30,7 @@
       "skills/agent-datasets",
       "skills/agent-delegation",
       "skills/agent-education",
+      "skills/agent-electrical-records",
       "skills/agent-energy",
       "skills/agent-evaluation",
       "skills/agent-events",
@@ -117,6 +118,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "bb5b03c5c1ad9be8d480a94ab4e72332804026f0"
+    "ref": "8619e5cd7e62b09900e827913eba3d5d8eb664d2"
   }
 }
