@@ -16,6 +16,7 @@
       "skills/agent-broadcasting-records",
       "skills/agent-business-verification-records",
       "skills/agent-capacity",
+      "skills/agent-carpentry-records",
       "skills/agent-childcare-records",
       "skills/agent-claims",
       "skills/agent-coffee-records",
@@ -120,6 +121,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "b70ab6adb5c9f779dfbc5f3f92df2ab45c28d8e9"
+    "ref": "22677e21bbe5b61fbe970b611b5ed88d0cbe9607"
   }
 }
