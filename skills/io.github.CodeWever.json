@@ -43,6 +43,7 @@
       "skills/agent-forestry-records",
       "skills/agent-franchise-records",
       "skills/agent-funeral-records",
+      "skills/agent-glassworks-records",
       "skills/agent-goals",
       "skills/agent-govcon",
       "skills/agent-governance",
@@ -122,6 +123,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "83b8f2674aabedf316e16a6bf7730f1a9a6f3244"
+    "ref": "2dfa5f065c4d5ca5ef888e07342700c0f38ead53"
   }
 }
