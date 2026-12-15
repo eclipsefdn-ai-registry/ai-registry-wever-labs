@@ -64,6 +64,7 @@
       "skills/agent-ip-records",
       "skills/agent-knowledge",
       "skills/agent-labor-verification",
+      "skills/agent-land-surveying-records",
       "skills/agent-landscaping-records",
       "skills/agent-learning",
       "skills/agent-legal",
@@ -124,6 +125,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "b2cb792c1c0978344036a7b956d49bfec0fe7f9b"
+    "ref": "512c12b9d501d204218d15698ae011bd595d26dc"
   }
 }
