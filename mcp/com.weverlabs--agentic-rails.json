@@ -1,9 +1,9 @@
 {
   "serverId": "com.weverlabs/agentic-rails",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "config": {
     "type": "streamable-http",
     "url": "https://weverlabs.com/mcp"
   },
-  "version": "1.8.101"
+  "version": "1.8.102"
 }
