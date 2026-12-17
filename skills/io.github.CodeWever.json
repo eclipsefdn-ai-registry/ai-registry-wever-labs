@@ -7,6 +7,7 @@
       "skills/agent-access",
       "skills/agent-accountability",
       "skills/agent-agriculture-records",
+      "skills/agent-apiary-records",
       "skills/agent-aquaculture-records",
       "skills/agent-automotive",
       "skills/agent-aviation-records",
@@ -126,6 +127,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "9a8d7deb62644faeee3e7e95ff3d29148736b34c"
+    "ref": "e50161a2dc99a2436612dd668819a9d2f6960e59"
   }
 }
