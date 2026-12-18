@@ -102,6 +102,7 @@
       "skills/agent-risk",
       "skills/agent-roles",
       "skills/agent-roofing-records",
+      "skills/agent-satellite-records",
       "skills/agent-sawmill-records",
       "skills/agent-shipyard-records",
       "skills/agent-steel-records",
@@ -130,6 +131,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "efa67914aa43b6b59fadf4ea738c1a14fa09f223"
+    "ref": "2077d32ecd3bf869c6422d39b4d07b1611b05c03"
   }
 }
