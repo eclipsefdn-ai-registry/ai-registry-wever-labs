@@ -90,6 +90,7 @@
       "skills/agent-pipeline-records",
       "skills/agent-plumbing-records",
       "skills/agent-printing-records",
+      "skills/agent-prompt-records",
       "skills/agent-purchases",
       "skills/agent-railroad-records",
       "skills/agent-readiness",
@@ -131,6 +132,6 @@
       "skills/tokenized-purchase",
       "skills/wever-frequency"
     ],
-    "ref": "2077d32ecd3bf869c6422d39b4d07b1611b05c03"
+    "ref": "039aa603761fbae8e12cbf5c039a7c0e72667352"
   }
 }
